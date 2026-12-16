@@ -1,0 +1,9 @@
+**/App_Data
+**/bin
+**/obj
+**/TestResults
+**/.env
+.git
+.vs
+tests
+docs

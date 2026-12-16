@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+**/App_Data/
+**/TestResults/
+*.user
+*.suo
+*.db*
+*.eml
+*.log
+*.pfx
+*.pubxml
+.env
+.vs/
+.vscode/
+.idea/
+.DS_Store
+artifacts/

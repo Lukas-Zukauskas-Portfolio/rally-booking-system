@@ -1,0 +1,13 @@
+# Local development only. On this loopback port both demo roles are public.
+services:
+  rally:
+    build: .
+    ports:
+      - "127.0.0.1:5180:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      Demo: "true"
+    volumes:
+      - rally-demo:/data
+volumes:
+  rally-demo:
